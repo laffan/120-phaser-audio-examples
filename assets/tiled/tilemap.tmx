@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="23" height="18" tilewidth="32" tileheight="32" infinite="0" nextlayerid="5" nextobjectid="8">
+ <editorsettings>
+  <export target="tilemap.json" format="json"/>
+ </editorsettings>
+ <tileset firstgid="1" name="tiles" tilewidth="32" tileheight="32" tilecount="25" columns="5">
+  <image source="tiles.png" width="160" height="160"/>
+ </tileset>
+ <objectgroup id="4" name="Zones">
+  <object id="1" name="audioZone1" x="327.089" y="209.599" width="370.84" height="360.913">
+   <ellipse/>
+  </object>
+  <object id="3" name="audioZone2" x="606.877" y="29.4499" width="89.4859" height="85.3477">
+   <ellipse/>
+  </object>
+  <object id="5" name="audioPoint1" x="56.9654" y="76.6106">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

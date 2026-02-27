@@ -1,0 +1,25 @@
+{
+  "resources": ["game-audio.wav"],
+  "spritemap": {
+    "ambience": {
+      "start": 0,
+      "end": 45,
+      "loop": true
+    },
+    "simpsons": {
+      "start": 45,
+      "end": 58,
+      "loop": false
+    },
+    "seagull": {
+      "start": 61,
+      "end": 63,
+      "loop": false
+    },
+    "alarm": {
+      "start": 67,
+      "end": 69,
+      "loop": false
+    }
+  }
+}

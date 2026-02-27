@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Audio Demos</title>
+  <style>
+    body { font-family: monospace; }
+    h1 { margin-bottom: 1rem; }
+    nav a {
+      display: block;
+      margin: 0.5rem 0;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    nav a:hover { text-decoration: underline; }
+    #game-container { margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <h3>Listen!</h3>
+  <nav>
+    <a href="#" onclick="loadScene('0_Basic')">Basic</a>
+    <a href="#" onclick="loadScene('1_Triggers')">Triggers</a>
+    <a href="#" onclick="loadScene('2_Tiled')">Tiled</a>
+    <a href="#" onclick="loadScene('3_ToneBasic')">Tone.js Basic</a>
+    <a href="#" onclick="loadScene('4_Tone')">Tone.js Advanced</a>
+  </nav>
+  <div id="game-container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+  <script src="src/main.js"></script>
+  <script src="src/0_Basic.js"></script>
+  <script src="prefabs/BaseLevel.js"></script>
+  <script src="prefabs/AlarmMarker.js"></script>
+  <script src="helpers/visualizeZone.js"></script>
+  <script src="src/1_Triggers.js"></script>
+  <script src="src/2_Tiled.js"></script>
+  <script src="src/3_ToneBasic.js"></script>
+  <script src="src/4_Tone.js"></script>
+</body>
+</html>
